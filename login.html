@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="login.css">
+  <title>Vida Vermelha – Doe sangue. Salve vidas.</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  
+</head>
+<body>
+
+  <!-- ======= CABEÇALHO / LOGO ======= -->
+  <header class="cabecalho">
+    <!-- Logo SVG inline baseada na imagem enviada -->
+    <svg class="cabecalho-logo" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Vida Vermelha">
+      <path d="
+        M 100 175
+        C 80 155, 20 120, 15 75
+        C 10 35, 45 15, 70 30
+        C 82 37, 95 55, 100 65
+        C 100 65, 108 48, 125 35
+        C 148 16, 185 38, 185 78
+        C 185 125, 125 158, 100 175 Z
+      " fill="none" stroke="#111" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Detalhe caligráfico inferior direito -->
+      <path d="M 155 138 Q 175 150, 170 170" fill="none" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+    </svg>
+
+    <div class="cabecalho-texto">
+      <h1 class="cabecalho-titulo">VIDA VERMELHA</h1>
+      <p class="cabecalho-subtitulo">Doe sangue. Salve vidas.</p>
+    </div>
+  </header>
+
+  <!-- ======= CARD DE LOGIN ======= -->
+  <main>
+    <div class="card-login" role="main">
+      <h2 class="card-titulo">Entre na sua conta</h2>
+
+      <!-- Formulário -->
+      <div class="grupo-campo">
+        <input
+          class="campo-entrada"
+          type="email"
+          placeholder="E-mail"
+          autocomplete="email"
+          aria-label="E-mail"
+          required
+        />
+      </div>
+
+      <div class="grupo-campo">
+        <input
+          class="campo-entrada"
+          type="password"
+          placeholder="Senha"
+          autocomplete="current-password"
+          aria-label="Senha"
+          required
+        />
+      </div>
+
+      <button class="botao-entrar" type="button" aria-label="Entrar na conta">
+       <a href="incentivo.html" class="link-entrar">ENTRAR</a>
+      </button>
+
+      <!-- Rodapé do card -->
+      <div class="rodape-card">
+        <p class="texto-cadastro">
+          Não tem conta?&nbsp;
+          <a href="cadastre.html" class="link-cadastro">Cadastre-se agora</a>
+        </p>
+
+        <p class="mensagem-doacao">
+          <!-- Ícone coração pequeno -->
+          <svg width="13" height="13" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 21C10.5 19.7 3 14.5 3 9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 5.5-7.5 10.7-9 12z"/>
+          </svg>
+          Sua doação pode salvar até 3 vidas
+        </p>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>

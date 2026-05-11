@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <link rel="stylesheet" href="incentivo.css" />
+    <title>Vida Vermelha - Doe Sangue, Doe Esperança</title>
+  </head>
+  <body>
+    <nav class="navbar" aria-label="Navegação principal">
+      <div class="logo">
+        <div class="logo-icon">🩸</div>
+        <div class="logo-texto">Vida<span>Vermelha</span></div>
+      </div>
+      <ul class="menu">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#importancia">Importância</a></li>
+        <li><a href="#requisitos">Requisitos</a></li>
+        <li><a href="#onde-doar">Onde Doar</a></li>
+        <li>
+          <a href="#" id="botao-doar-nav-link" class="btn-doar-nav"
+            >Quero Doar ❤️</a
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- HERO / INÍCIO -->
+      <section id="inicio" class="hero">
+        <div class="hero-conteudo">
+          <h1>
+            Uma atitude simples<br />pode
+            <span class="destaque">salvar até 4 vidas</span>
+          </h1>
+          <p>
+            Você não precisa ser herói. Basta ter um coração generoso e 15
+            minutos do seu tempo. Doe sangue, doe vida.
+          </p>
+          <button class="botao-primario" id="btn-hero-doar">
+            🩸 Quero ser um doador
+          </button>
+        </div>
+        <div class="hero-imagem">
+          <svg
+            width="260"
+            height="200"
+            viewBox="0 0 300 200"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M150 40 C 130 20, 90 30, 80 60 C70 90, 90 120, 120 130 C 140 137, 160 137, 180 130 C210 120, 230 90, 220 60 C210 30, 170 20, 150 40Z"
+              fill="#d42e2e"
+              fill-opacity="0.85"
+            />
+            <circle cx="150" cy="95" r="14" fill="white" />
+            <path d="M150 185 L160 150 L140 150 Z" fill="#a51f1f" />
+            <path
+              d="M115 170 L150 180 L185 170"
+              stroke="#d42e2e"
+              stroke-width="6"
+              stroke-linecap="round"
+              fill="none"
+            />
+            <text
+              x="130"
+              y="105"
+              font-size="20"
+              fill="#d42e2e"
+              font-weight="bold"
+            >
+              ❤️
+            </text>
+          </svg>
+        </div>
+      </section>
+
+      <!-- SEÇÃO IMPORTÂNCIA / CARDS -->
+      <section id="importancia" class="info-doacao">
+        <h2 class="titulo-secao">Por que doar sangue?</h2>
+        <div class="cards">
+          <div class="card">
+            <div class="card-icone">🏥</div>
+            <h3>Salva vidas</h3>
+            <p>
+              Uma única doação pode beneficiar até 4 pacientes em tratamento
+              intensivo, cirurgias e emergências.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-icone">💪</div>
+            <h3>Atitude saudável</h3>
+            <p>
+              Seu corpo renova o sangue rapidamente. Doar é seguro e ainda
+              estimula a medula óssea.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-icone">🤝</div>
+            <h3>Solidariedade</h3>
+            <p>
+              Gestos generosos fortalecem comunidades. Doe para quem você nem
+              conhece, mas que precisa.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-icone">📅</div>
+            <h3>Doação regular</h3>
+            <p>
+              Homens: até 4x/ano | Mulheres: até 3x/ano. Intervalo de 60 dias
+              (homens) e 90 dias (mulheres).
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- REQUISITOS -->
+      <section id="requisitos" class="requisitos">
+        <h2 class="titulo-secao">Quem pode doar?</h2>
+        <div class="lista-requisitos">
+          <div class="item-requisito">
+            <span class="check">✔</span> Ter entre 16 e 69 anos
+          </div>
+          <div class="item-requisito">
+            <span class="check">✔</span> Peso mínimo de 50kg
+          </div>
+          <div class="item-requisito">
+            <span class="check">✔</span> Estar descansado e alimentado
+          </div>
+          <div class="item-requisito">
+            <span class="check">✔</span> Levar documento oficial com foto
+          </div>
+          <div class="item-requisito">
+            <span class="check">✔</span> Não estar gripado ou com febre
+          </div>
+          <div class="item-requisito">
+            <span class="check">❤️</span> Menores de 18 precisam autorização
+          </div>
+        </div>
+        <p style="margin-top: 2rem; font-size: 0.95rem; color: #5c3b2e">
+          *Consulte impedimentos temporários ou definitivos com a equipe de
+          saúde.
+        </p>
+      </section>
+
+      <!-- LOCALIZADOR COM JS DINÂMICO -->
+      <section id="onde-doar" class="localizador">
+        <h2 class="titulo-secao">📍 Encontre um hemocentro perto de você</h2>
+        <button class="botao-local" id="btn-buscar-postos">
+          🔍 Buscar unidades próximas
+        </button>
+        <div id="container-postos" style="min-height: 180px"></div>
+        <div class="card-postos" id="lista-postos" style="display: none">
+          <!-- postos serão preenchidos via js -->
+        </div>
+        <p id="erro-local" style="color: #d42e2e; margin-top: 0.5rem"></p>
+      </section>
+
+      <!-- depoimento emocionante -->
+      <div class="depoimento">
+        <span style="font-size: 2.5rem">💬</span>
+        <div class="citacao">
+          "Doei sangue pela primeira vez aos 20 anos. Hoje, já fiz 12 doações e
+          sei que cada bolsa foi esperança para alguém. Faça esse bem!"
+        </div>
+        <div class="autor">— Mariana C., doadora voluntária</div>
+      </div>
+    </main>
+
+    <footer class="rodape">
+      <p>❤️ Doe sangue, doe vida. Seu gesto é transformador.</p>
+      <p style="margin-top: 0.8rem; font-size: 0.8rem">
+        © 2026 Vida Vermelha · Incentivo à doação de sangue · Informações
+        baseadas no Ministério da Saúde
+      </p>
+    </footer>
+
+    <!-- MODAL DE INCENTIVO -->
+    <div id="modal-incentivo" class="modal-doacao">
+      <div class="modal-conteudo">
+        <h3>🩸 Juntos salvamos vidas</h3>
+        <p style="margin: 1rem 0">
+          Você está a um passo de fazer a diferença! Entre em contato com o
+          hemocentro mais próximo e agende sua doação. Leve amor no coração e
+          coragem na veia.
+        </p>
+        <p>
+          <strong>Ligue 0800 123 4567</strong> ou procure um posto de coleta.
+        </p>
+        <button class="fechar-modal" id="fechar-modal-btn">Fechar ❤️</button>
+      </div>
+    </div>
+    <script src="inventivo.js"></script>
+  </body>
+</html>

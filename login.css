@@ -1,0 +1,255 @@
+    /* ===========================
+       VARIÁVEIS GLOBAIS
+    =========================== */
+    :root {
+      --vermelho-principal: #c0172a;
+      --vermelho-escuro:    #8f0f1e;
+      --vermelho-claro:     #e8203a;
+      --vermelho-card:      #b5121e;
+      --branco:             #ffffff;
+      --cinza-claro:        #f0f0f0;
+      --cinza-fundo:        #d8d8d8;
+      --cinza-escuro:       #444;
+      --preto:              #111;
+      --sombra-card:        0 12px 40px rgba(0, 0, 0, 0.22);
+      --raio:               14px;
+      --fonte:              'Montserrat', sans-serif;
+    }
+
+    /* ===========================
+       RESET BÁSICO
+    =========================== */
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* ===========================
+       CORPO / FUNDO
+    =========================== */
+    body {
+      font-family: var(--fonte);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(160deg, #bfbfbf 0%, #e8e8e8 40%, #c8c8c8 100%);
+      padding: 24px 16px;
+    }
+
+    /* ===========================
+       CABEÇALHO / LOGO
+    =========================== */
+    .cabecalho {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 36px;
+      animation: deslizarBaixo 0.6s ease both;
+    }
+
+    .cabecalho-logo {
+      width: 70px;
+      height: auto;
+      flex-shrink: 0;
+    }
+
+    .cabecalho-texto {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .cabecalho-titulo {
+      font-size: clamp(1.6rem, 5vw, 2.4rem);
+      font-weight: 800;
+      color: var(--preto);
+      letter-spacing: -0.5px;
+      line-height: 1.1;
+    }
+
+    .cabecalho-subtitulo {
+      font-size: clamp(0.85rem, 2.5vw, 1rem);
+      font-weight: 600;
+      color: var(--cinza-escuro);
+      margin-top: 4px;
+    }
+
+    /* ===========================
+       CARD DE LOGIN
+    =========================== */
+    .card-login {
+      background: var(--vermelho-principal);
+      border-radius: var(--raio);
+      padding: 32px 28px 28px;
+      width: 100%;
+      max-width: 380px;
+      box-shadow: var(--sombra-card);
+      animation: deslizarCima 0.65s ease both;
+      animation-delay: 0.1s;
+    }
+
+    .card-titulo {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--branco);
+      margin-bottom: 22px;
+      letter-spacing: 0.2px;
+    }
+
+    /* ===========================
+       CAMPOS DO FORMULÁRIO
+    =========================== */
+    .grupo-campo {
+      margin-bottom: 14px;
+    }
+
+    .campo-entrada {
+      width: 100%;
+      background: var(--vermelho-escuro);
+      border: none;
+      border-radius: 8px;
+      padding: 14px 16px;
+      font-family: var(--fonte);
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--branco);
+      outline: none;
+      transition: background 0.25s, box-shadow 0.25s;
+      --webkit-appearance: none;
+    }
+
+    .campo-entrada::placeholder {
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .campo-entrada:focus {
+      background: #7a0b16;
+      box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2);
+    }
+
+    /* Corrige autofill em navegadores Webkit */
+    .campo-entrada:-webkit-autofill {
+      -webkit-box-shadow: 0 0 0 1000px var(--vermelho-escuro) inset;
+      -webkit-text-fill-color: var(--branco);
+    }
+
+    /* ===========================
+       BOTÃO ENTRAR
+    =========================== */
+    .botao-entrar {
+      width: 100%;
+      margin-top: 6px;
+      padding: 14px;
+      background: var(--branco);
+      color: var(--vermelho-principal);
+      border: none;
+      border-radius: 8px;
+      font-family: var(--fonte);
+      font-size: 0.9rem;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s, transform 0.15s, box-shadow 0.2s;
+    }
+
+    .botao-entrar a{
+        color: var(--vermelho-principal);
+        text-decoration: none;
+    }
+
+    .botao-entrar:hover {
+      background: var(--cinza-claro);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+      transform: translateY(-1px);
+    }
+
+    .botao-entrar:active {
+      transform: translateY(0);
+      box-shadow: none;
+    }
+
+    /* ===========================
+       RODAPÉ DO CARD
+    =========================== */
+    .rodape-card {
+      margin-top: 18px;
+      text-align: center;
+    }
+
+    .texto-cadastro {
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .link-cadastro {
+      color: var(--branco);
+      font-weight: 700;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+
+    .link-cadastro:hover {
+      opacity: 0.75;
+      text-decoration: underline;
+    }
+
+    .mensagem-doacao {
+      margin-top: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-size: 0.73rem;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .mensagem-doacao svg {
+      flex-shrink: 0;
+      fill: rgba(255, 255, 255, 0.7);
+    }
+
+    /* ===========================
+       ANIMAÇÕES
+    =========================== */
+    @keyframes deslizarBaixo {
+      from { opacity: 0; transform: translateY(-20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes deslizarCima {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===========================
+       RESPONSIVIDADE MOBILE
+    =========================== */
+    @media (max-width: 420px) {
+      .cabecalho {
+        gap: 12px;
+        margin-bottom: 28px;
+      }
+
+      .cabecalho-logo {
+        width: 54px;
+      }
+
+      .card-login {
+        padding: 26px 20px 22px;
+      }
+
+      .card-titulo {
+        font-size: 1.1rem;
+      }
+    }
+
+    /* Telas muito pequenas (ex: Galaxy Fold aberto) */
+    @media (max-width: 320px) {
+      .cabecalho {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
